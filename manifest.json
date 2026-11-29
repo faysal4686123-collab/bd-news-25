@@ -1,1 +1,11 @@
-{"name":"BD News 24","short_name":"BD News","start_url":"./","display":"standalone","background_color":"#f3f6f5","theme_color":"#087f5b","description":"Bangla and English news","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+ "name":"BD News 24",
+ "short_name":"BD News 24",
+ "description":"Bangla news app",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#f4f7f5",
+ "theme_color":"#087443",
+ "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
